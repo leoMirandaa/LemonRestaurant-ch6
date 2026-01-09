@@ -14,7 +14,7 @@ struct ContentView: View {
                 .font(.system(size:50))//size
                 .foregroundColor(.green)//color
             
-            Text("Hello, world!")//view
+            Text("Hello, world 2.0!")//view
                 .font(.title2) // font style
                 .padding()//space
             
